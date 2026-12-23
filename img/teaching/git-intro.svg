@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 495" role="img" aria-label="Git branching diagram">
+  <rect width="880" height="495" fill="#ffffff"/>
+  <g fill="none" stroke-linecap="round" stroke-width="10">
+    <!-- main line -->
+    <path d="M70 300 H810" stroke="#27685d"/>
+    <!-- feature branch: splits off and merges back -->
+    <path d="M250 300 C 300 300, 300 175, 360 175 H 560 C 620 175, 620 300, 670 300" stroke="#3e6f93"/>
+  </g>
+  <!-- commits on main -->
+  <g fill="#fbfaf6" stroke="#27685d" stroke-width="8">
+    <circle cx="110" cy="300" r="22"/>
+    <circle cx="250" cy="300" r="22"/>
+    <circle cx="460" cy="300" r="22"/>
+    <circle cx="670" cy="300" r="28"/>
+  </g>
+  <circle cx="670" cy="300" r="10" fill="#27685d"/>
+  <!-- commits on branch -->
+  <g fill="#fbfaf6" stroke="#3e6f93" stroke-width="8">
+    <circle cx="390" cy="175" r="22"/>
+    <circle cx="530" cy="175" r="22"/>
+  </g>
+  <!-- arrow showing the line continues -->
+  <path d="M790 284 L812 300 L790 316" fill="none" stroke="#27685d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
